@@ -1,0 +1,8 @@
+POST /hooks/shopify HTTP/1.1
+Content-Type: application/json
+X-Shopify-Topic: orders/create
+X-Shopify-Shop-Domain: example-outfitters.myshopify.com
+X-Shopify-Webhook-Id: 3f1c2a9e-0b7d-4c55-9a10-6d2e8f4b7c01
+X-Shopify-Triggered-At: 2026-03-02T09:15:44.318Z
+X-Shopify-Hmac-Sha256: c3ludGhldGljLXNpZ25hdHVyZS1ub3QtdmFsaWQ=
+X-Shopify-API-Version: 2026-01

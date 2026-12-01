@@ -1,0 +1,9 @@
+{
+  "note": "Cursor state the Sync connector held before this poll (not a ServiceNow payload).",
+  "last_seen": {
+    "9d385017c611228701d22104cc95c371": {
+      "state": "2",
+      "sys_updated_on": "2026-03-01 08:31:12"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "specversion": "1.0",
+    "type": "com.twilio.messaging.message.delivered",
+    "source": "/2010-04-01/Accounts/AC00000000000000000000000000000001/Messages/SM00000000000000000000000000000417.json",
+    "id": "EZ00000000000000000000000000000a01",
+    "dataschema": "https://events-schemas.twilio.com/Messaging.MessageStatus/6",
+    "datacontenttype": "application/json",
+    "time": "2026-03-02T10:16:03.000Z",
+    "data": {
+      "messageSid": "SM00000000000000000000000000000417",
+      "timestamp": "2026-03-02T10:16:03.000Z",
+      "accountSid": "AC00000000000000000000000000000001",
+      "from": "+15550100000",
+      "to": "+15550100417",
+      "messageStatus": "DELIVERED"
+    }
+  },
+  {
+    "specversion": "1.0",
+    "type": "com.twilio.messaging.message.failed",
+    "source": "/2010-04-01/Accounts/AC00000000000000000000000000000001/Messages/SM00000000000000000000000000000388.json",
+    "id": "EZ00000000000000000000000000000a02",
+    "dataschema": "https://events-schemas.twilio.com/Messaging.MessageStatus/6",
+    "datacontenttype": "application/json",
+    "time": "2026-03-02T10:16:04.000Z",
+    "data": {
+      "messageSid": "SM00000000000000000000000000000388",
+      "timestamp": "2026-03-02T10:16:04.000Z",
+      "accountSid": "AC00000000000000000000000000000001",
+      "from": "+15550100000",
+      "to": "+15550100388",
+      "messageStatus": "FAILED",
+      "errorCode": 30003
+    }
+  }
+]

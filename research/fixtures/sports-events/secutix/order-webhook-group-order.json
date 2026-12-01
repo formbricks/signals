@@ -1,0 +1,57 @@
+{
+  "orderDetailsData": {
+    "orderId": 10000731442,
+    "orderState": "CLOSED",
+    "creationDateTime": "2027-02-20T19:42:11.305+01:00",
+    "referenceDate": "2027-02-20T02:00:00.000+01:00",
+    "saleAmount": 14800,
+    "preSaleAmount": 0,
+    "reservationAmount": 0,
+    "optionAmount": 0,
+    "waitingAccountBalanceAmount": 0,
+    "operationDatas": [
+      {
+        "operationId": 10231775020411,
+        "kind": "SIMPLE_PRODUCT",
+        "type": "SALE",
+        "quantity": 4,
+        "basePrice": 3700,
+        "unitPrice": 3700,
+        "totalAmount": 14800,
+        "productId": 101095881204,
+        "product": "Riverside Rovers - Kestrel City",
+        "productCode": "RRKC2703",
+        "siteId": 466700311,
+        "site": "Harbour Park Stadium",
+        "contingentId": 466646159,
+        "contingent": "Online sales",
+        "numbered": true,
+        "audienceSubCategoryId": 306159078,
+        "audienceSubCategory": "Adult",
+        "operationNumber": 1,
+        "productFamilyType": "SINGLE_ENTRY",
+        "season": "Season 2026/27",
+        "itemDate": "2027-03-14T18:30:00.000+01:00",
+        "catalogCurrency": { "currencyCode": "EUR", "symbol": "€", "fractionDigit": 2, "minAmount": 10 },
+        "isNominative": false
+      }
+    ],
+    "movementDatas": [
+      { "movementId": 10231775020501, "operationId": 10231775020411, "type": "SIMPLE_PRODUCT", "contactReference": "88213", "instanceNumber": 1, "transferable": true },
+      { "movementId": 10231775020502, "operationId": 10231775020411, "type": "SIMPLE_PRODUCT", "contactReference": "88213", "instanceNumber": 2, "transferable": true },
+      { "movementId": 10231775020503, "operationId": 10231775020411, "type": "SIMPLE_PRODUCT", "contactReference": "88213", "instanceNumber": 3, "transferable": true },
+      { "movementId": 10231775020504, "operationId": 10231775020411, "type": "SIMPLE_PRODUCT", "contactReference": "88213", "instanceNumber": 4, "transferable": true }
+    ],
+    "movementTicketDatas": [
+      { "movementId": 10231775020501, "ticketId": 10231775030001, "barcode": "3310482277190045120600170011", "taxNumber": "RR-7719004" },
+      { "movementId": 10231775020502, "ticketId": 10231775030002, "barcode": "3310482277190045120600170028", "taxNumber": "RR-7719005" },
+      { "movementId": 10231775020503, "ticketId": 10231775030003, "barcode": "3310482277190045120600170035", "taxNumber": "RR-7719006" },
+      { "movementId": 10231775020504, "ticketId": 10231775030004, "barcode": "3310482277190045120600170042", "taxNumber": "RR-7719007" }
+    ],
+    "contactReference": "88213",
+    "orderType": "SALE",
+    "salesChannelType": "INTERNET_B2C",
+    "orderSecretId": "7c0d4f0e-52c1-4f0b-9a55-0f4d2b6a91ce_10000731442",
+    "orderOriginator": "TICKETSHOP"
+  }
+}

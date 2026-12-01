@@ -1,0 +1,12 @@
+{
+  "BusinessEventId": "SalesOrderConfirmedBusinessEvent",
+  "ControlNumber": 5637166326,
+  "EventId": "A4E2C1B7-9D3F-4E55-8A10-6D2E8F4B7C01",
+  "EventTime": "/Date(1772442965000)/",
+  "MajorVersion": 0,
+  "MinorVersion": 0,
+  "LegalEntity": "XMPL",
+  "SalesOrderId": "SO-000123456",
+  "SalesOrderCustomerAccount": "C-104217",
+  "ConfirmDate": "/Date(1772409600000)/"
+}

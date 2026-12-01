@@ -1,0 +1,14 @@
+{"charge_point_id": "CP-0417", "dir": "in", "frame": "[2,\"1001\",\"Heartbeat\",{}]"}
+{"charge_point_id": "CP-0417", "dir": "out", "frame": "[3,\"1001\",{\"currentTime\":\"2026-03-02T07:59:30.000Z\"}]"}
+{"charge_point_id": "CP-0417", "dir": "in", "frame": "[2,\"1002\",\"StatusNotification\",{\"connectorId\":1,\"errorCode\":\"NoError\",\"status\":\"Preparing\",\"timestamp\":\"2026-03-02T08:00:02Z\"}]"}
+{"charge_point_id": "CP-0417", "dir": "out", "frame": "[3,\"1002\",{}]"}
+{"charge_point_id": "CP-0417", "dir": "in", "frame": "[2,\"1003\",\"StartTransaction\",{\"connectorId\":1,\"idTag\":\"04A1B2C3D4E5F6\",\"meterStart\":152340,\"timestamp\":\"2026-03-02T08:00:41Z\"}]"}
+{"charge_point_id": "CP-0417", "dir": "out", "frame": "[3,\"1003\",{\"idTagInfo\":{\"status\":\"Accepted\"},\"transactionId\":88417}]"}
+{"charge_point_id": "CP-0417", "dir": "in", "frame": "[2,\"1004\",\"MeterValues\",{\"connectorId\":1,\"transactionId\":88417,\"meterValue\":[{\"timestamp\":\"2026-03-02T08:15:41Z\",\"sampledValue\":[{\"value\":\"155910\",\"measurand\":\"Energy.Active.Import.Register\",\"unit\":\"Wh\"},{\"value\":\"14.2\",\"measurand\":\"Power.Active.Import\",\"unit\":\"kW\"}]}]}]"}
+{"charge_point_id": "CP-0417", "dir": "out", "frame": "[3,\"1004\",{}]"}
+{"charge_point_id": "CP-0417", "dir": "in", "frame": "[2,\"1005\",\"StatusNotification\",{\"connectorId\":1,\"errorCode\":\"GroundFailure\",\"status\":\"Faulted\",\"timestamp\":\"2026-03-02T08:21:07Z\",\"vendorErrorCode\":\"E-41\"}]"}
+{"charge_point_id": "CP-0417", "dir": "out", "frame": "[3,\"1005\",{}]"}
+{"charge_point_id": "CP-0417", "dir": "in", "frame": "[2,\"1006\",\"StopTransaction\",{\"transactionId\":88417,\"idTag\":\"04A1B2C3D4E5F6\",\"meterStop\":157020,\"timestamp\":\"2026-03-02T08:21:09Z\",\"reason\":\"EmergencyStop\"}]"}
+{"charge_point_id": "CP-0417", "dir": "out", "frame": "[3,\"1006\",{\"idTagInfo\":{\"status\":\"Accepted\"}}]"}
+{"charge_point_id": "CP-0417", "dir": "in", "frame": "[2,\"1007\",\"Heartbeat\",{}]"}
+{"charge_point_id": "CP-0417", "dir": "out", "frame": "[4,\"1007\",\"InternalError\",\"Synthetic error frame\",{}]"}

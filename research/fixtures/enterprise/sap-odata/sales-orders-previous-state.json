@@ -1,0 +1,10 @@
+{
+  "note": "Cursor state the Sync connector held before this poll (not an SAP payload).",
+  "last_seen": {
+    "123456": {
+      "OverallSDProcessStatus": "A",
+      "OverallDeliveryStatus": "A",
+      "LastChangeDateTime": "/Date(1772442942000+0000)/"
+    }
+  }
+}

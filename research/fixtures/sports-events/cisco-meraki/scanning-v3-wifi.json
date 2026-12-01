@@ -1,0 +1,36 @@
+{
+  "version": "3.0",
+  "secret": "fixture-shared-secret",
+  "type": "WiFi",
+  "data": {
+    "networkId": "N_600000000000000001",
+    "observations": [
+      {
+        "clientMac": "da:a1:19:00:00:01",
+        "locations": [
+          { "x": [], "y": [], "lng": 9.9901, "lat": 53.5402, "floorPlanId": null, "floorPlanName": null, "variance": 21.4, "nearestApTags": ["north-concourse", "kiosk-n12"], "time": "2027-03-14T16:41:30Z", "rssiRecords": [ { "apMac": "00:18:0a:00:00:a1", "rssi": -71 }, { "apMac": "00:18:0a:00:00:a2", "rssi": -80 } ] }
+        ],
+        "latestRecord": { "time": "2027-03-14T16:41:30Z", "nearestApMac": "00:18:0a:00:00:a1", "nearestApRssi": -71 },
+        "ssid": null,
+        "os": null,
+        "manufacturer": null,
+        "ipv4": null,
+        "ipv6": null,
+        "userId": null
+      },
+      {
+        "clientMac": "3c:22:fb:00:00:07",
+        "locations": [
+          { "x": [], "y": [], "lng": 9.9903, "lat": 53.5401, "floorPlanId": null, "floorPlanName": null, "variance": 6.2, "nearestApTags": ["north-concourse"], "time": "2027-03-14T16:41:12Z", "rssiRecords": [ { "apMac": "00:18:0a:00:00:a2", "rssi": -58 } ] }
+        ],
+        "latestRecord": { "time": "2027-03-14T16:41:12Z", "nearestApMac": "00:18:0a:00:00:a2", "nearestApRssi": -58 },
+        "ssid": "HarbourPark-Fan-WiFi",
+        "os": "iOS",
+        "manufacturer": "Apple",
+        "ipv4": "/10.20.31.7",
+        "ipv6": null,
+        "userId": "imke.fixture@example.com"
+      }
+    ]
+  }
+}

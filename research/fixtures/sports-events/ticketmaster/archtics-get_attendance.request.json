@@ -1,0 +1,16 @@
+{
+  "header": {
+    "ver": 1,
+    "src_sys_type": 2,
+    "src_sys_name": "signals-fixture",
+    "archtics_version": "V999"
+  },
+  "command1": {
+    "cmd": "get_attendance",
+    "ref": "fixture-0001",
+    "uid": "user99",
+    "dsn": "apigee",
+    "page": "0",
+    "event_name": "RR270314"
+  }
+}

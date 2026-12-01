@@ -1,0 +1,53 @@
+{
+  "MessageId": "5ED82C10-50BB-470C-A26E-AA2DA3D4E417",
+  "MessageType": "ua-data",
+  "PublisherId": "escalator-gw-03",
+  "Messages": [
+    {
+      "DataSetWriterId": 62541,
+      "SequenceNumber": 8812,
+      "MetaDataVersion": {
+        "MajorVersion": 672338910,
+        "MinorVersion": 672341762
+      },
+      "Timestamp": "2026-03-02T06:02:11.250Z",
+      "Payload": {
+        "Escalator.E3.RunState": {
+          "Value": 0,
+          "SourceTimestamp": "2026-03-02T06:02:11.031Z"
+        },
+        "Escalator.E3.FaultCode": {
+          "Value": 204,
+          "SourceTimestamp": "2026-03-02T06:02:11.031Z"
+        },
+        "Escalator.E3.MotorTempC": {
+          "Value": 61.5,
+          "SourceTimestamp": "2026-03-02T06:02:10.900Z"
+        }
+      }
+    },
+    {
+      "DataSetWriterId": 62542,
+      "SequenceNumber": 4410,
+      "MetaDataVersion": {
+        "MajorVersion": 672338910,
+        "MinorVersion": 672341762
+      },
+      "Timestamp": "2026-03-02T06:02:11.250Z",
+      "Payload": {
+        "Escalator.E4.RunState": {
+          "Value": 1,
+          "SourceTimestamp": "2026-03-02T04:58:00.000Z"
+        },
+        "Escalator.E4.FaultCode": {
+          "Value": 0,
+          "SourceTimestamp": "2026-03-02T04:58:00.000Z"
+        },
+        "Escalator.E4.MotorTempC": {
+          "Value": 44.0,
+          "SourceTimestamp": "2026-03-02T06:02:10.900Z"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+{"config":{"action":"attendee.checked_in","user_id":"308733706151","endpoint_url":"https://signals.example.com/hooks/eventbrite","webhook_id":"2006536"},"api_url":"https://www.eventbriteapi.com/v3/events/62541733007/attendees/1740001123/"}
+{"config":{"action":"attendee.checked_in","user_id":"308733706151","endpoint_url":"https://signals.example.com/hooks/eventbrite","webhook_id":"2006536"},"api_url":"https://www.eventbriteapi.com/v3/events/62541733007/attendees/1740001123/"}
+{"config":{"action":"attendee.updated","user_id":"308733706151","endpoint_url":"https://signals.example.com/hooks/eventbrite","webhook_id":"2006536"},"api_url":"https://www.eventbriteapi.com/v3/events/62541733007/attendees/1740001124/"}

@@ -1,0 +1,89 @@
+{
+  "pagination": { "object_count": 4, "page_number": 1, "page_size": 50, "page_count": 1, "has_more_items": false },
+  "attendees": [
+    {
+      "id": "1740001123",
+      "created": "2027-02-20T18:42:11Z",
+      "changed": "2027-03-14T16:41:09Z",
+      "ticket_class_id": "98001",
+      "ticket_class_name": "North Stand Adult",
+      "profile": { "first_name": "Imke", "last_name": "Fixture", "name": "Imke Fixture", "email": "imke.fixture@example.com" },
+      "barcodes": [
+        { "barcode": "9431002217400011230001", "status": "used", "created": "2027-02-20T18:42:12Z", "changed": "2027-03-14T16:41:07Z", "checkin_type": 1, "is_printed": false }
+      ],
+      "checked_in": true,
+      "cancelled": false,
+      "refunded": false,
+      "status": "Checked In",
+      "event_id": "62541733007",
+      "order_id": "9431002217",
+      "guestlist_id": null,
+      "invited_by": null,
+      "delivery_method": "electronic",
+      "resource_uri": "https://www.eventbriteapi.com/v3/events/62541733007/attendees/1740001123/"
+    },
+    {
+      "id": "1740001124",
+      "created": "2027-02-20T18:42:11Z",
+      "changed": "2027-03-12T08:05:44Z",
+      "ticket_class_id": "98001",
+      "ticket_class_name": "North Stand Adult",
+      "profile": { "first_name": "Tarek", "last_name": "Sample", "name": "Tarek Sample", "email": "tarek.sample@example.org" },
+      "barcodes": [
+        { "barcode": "9431002217400011240001", "status": "unused", "created": "2027-02-20T18:42:12Z", "changed": "2027-02-20T18:42:12Z", "checkin_type": 0, "is_printed": false }
+      ],
+      "checked_in": false,
+      "cancelled": false,
+      "refunded": false,
+      "status": "Attending",
+      "event_id": "62541733007",
+      "order_id": "9431002217",
+      "guestlist_id": null,
+      "invited_by": null,
+      "delivery_method": "electronic",
+      "resource_uri": "https://www.eventbriteapi.com/v3/events/62541733007/attendees/1740001124/"
+    },
+    {
+      "id": "1740001125",
+      "created": "2027-02-20T18:42:11Z",
+      "changed": "2027-02-20T18:42:12Z",
+      "ticket_class_id": "98001",
+      "ticket_class_name": "North Stand Adult",
+      "profile": { "first_name": "Imke", "last_name": "Fixture", "name": "Imke Fixture", "email": "imke.fixture@example.com" },
+      "barcodes": [
+        { "barcode": "9431002217400011250001", "status": "unused", "created": "2027-02-20T18:42:12Z", "changed": "2027-02-20T18:42:12Z", "checkin_type": 0, "is_printed": false }
+      ],
+      "checked_in": false,
+      "cancelled": false,
+      "refunded": false,
+      "status": "Attending",
+      "event_id": "62541733007",
+      "order_id": "9431002217",
+      "guestlist_id": null,
+      "invited_by": null,
+      "delivery_method": "electronic",
+      "resource_uri": "https://www.eventbriteapi.com/v3/events/62541733007/attendees/1740001125/"
+    },
+    {
+      "id": "1740001126",
+      "created": "2027-02-20T18:42:11Z",
+      "changed": "2027-03-02T10:00:31Z",
+      "ticket_class_id": "98001",
+      "ticket_class_name": "North Stand Adult",
+      "profile": { "first_name": "Imke", "last_name": "Fixture", "name": "Imke Fixture", "email": "imke.fixture@example.com" },
+      "barcodes": [
+        { "barcode": "9431002217400011260001", "status": "refunded", "created": "2027-02-20T18:42:12Z", "changed": "2027-03-02T10:00:31Z", "checkin_type": 0, "is_printed": false }
+      ],
+      "checked_in": false,
+      "cancelled": true,
+      "refunded": true,
+      "status": "Not Attending",
+      "event_id": "62541733007",
+      "order_id": "9431002217",
+      "guestlist_id": null,
+      "invited_by": null,
+      "delivery_method": "electronic",
+      "resource_uri": "https://www.eventbriteapi.com/v3/events/62541733007/attendees/1740001126/"
+    }
+  ]
+}

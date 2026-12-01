@@ -1,0 +1,56 @@
+[
+  {
+    "email": "test.customer.0417@example.com",
+    "timestamp": 1772442962,
+    "smtp-id": "<14c5d75ce93.dfd.64b469@ismtpd-555>",
+    "event": "processed",
+    "category": [
+      "order_confirmation"
+    ],
+    "sg_event_id": "cHJvY2Vzc2VkLTA0MTc",
+    "sg_message_id": "14c5d75ce93.dfd.64b469.filter0001.16648.5515E0B88.0",
+    "order_id": "EO-10427"
+  },
+  {
+    "email": "test.customer.0417@example.com",
+    "timestamp": 1772442964,
+    "smtp-id": "<14c5d75ce93.dfd.64b469@ismtpd-555>",
+    "event": "delivered",
+    "category": [
+      "order_confirmation"
+    ],
+    "sg_event_id": "ZGVsaXZlcmVkLTA0MTc",
+    "sg_message_id": "14c5d75ce93.dfd.64b469.filter0001.16648.5515E0B88.0",
+    "response": "250 OK",
+    "order_id": "EO-10427"
+  },
+  {
+    "email": "test.customer.0388@example.com",
+    "timestamp": 1772442965,
+    "smtp-id": "<14c5d75ce93.dfd.64b470@ismtpd-555>",
+    "event": "bounce",
+    "category": [
+      "order_confirmation"
+    ],
+    "sg_event_id": "Ym91bmNlLTAzODg",
+    "sg_message_id": "14c5d75ce93.dfd.64b470.filter0001.16648.5515E0B88.0",
+    "reason": "550 5.1.1 The email account that you tried to reach does not exist.",
+    "status": "5.1.1",
+    "type": "bounce",
+    "order_id": "EO-10431"
+  },
+  {
+    "email": "test.customer.0417@example.com",
+    "timestamp": 1772444490,
+    "event": "open",
+    "category": [
+      "order_confirmation"
+    ],
+    "sg_event_id": "b3Blbi0wNDE3",
+    "sg_message_id": "14c5d75ce93.dfd.64b469.filter0001.16648.5515E0B88.0",
+    "useragent": "Mozilla/5.0",
+    "ip": "192.0.2.17",
+    "sg_machine_open": true,
+    "order_id": "EO-10427"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "count": 6,
+  "next": null,
+  "previous": null,
+  "results": [
+    { "id": 50101, "successful": true,  "error_reason": null, "error_explanation": null, "position": 23442, "datetime": "2027-03-14T16:41:07Z", "created": "2027-03-14T16:41:08Z", "list": 44, "auto_checked_in": false, "gate": 4, "device": 2, "device_id": 12, "type": "entry" },
+    { "id": 50102, "successful": false, "error_reason": "already_redeemed", "error_explanation": null, "position": 23442, "datetime": "2027-03-14T16:41:19Z", "created": "2027-03-14T16:41:19Z", "list": 44, "auto_checked_in": false, "gate": 4, "device": 2, "device_id": 12, "type": "entry" },
+    { "id": 50377, "successful": true,  "error_reason": null, "error_explanation": null, "position": 23443, "datetime": "2027-03-14T16:43:52Z", "created": "2027-03-14T19:47:10Z", "list": 44, "auto_checked_in": false, "gate": 6, "device": 7, "device_id": 31, "type": "entry" },
+    { "id": 50378, "successful": true,  "error_reason": null, "error_explanation": null, "position": 23444, "datetime": "2027-03-14T16:44:01Z", "created": "2027-03-14T19:47:10Z", "list": 44, "auto_checked_in": false, "gate": 6, "device": 7, "device_id": 31, "type": "entry" },
+    { "id": 50379, "successful": false, "error_reason": "invalid", "error_explanation": null, "position": null, "datetime": "2027-03-14T16:44:30Z", "created": "2027-03-14T19:47:11Z", "list": 44, "auto_checked_in": false, "gate": 6, "device": 7, "device_id": 31, "type": "entry" },
+    { "id": 50380, "successful": true,  "error_reason": null, "error_explanation": null, "position": 23460, "datetime": "2027-03-14T20:09:44Z", "created": "2027-03-14T19:47:12Z", "list": 44, "auto_checked_in": false, "gate": 6, "device": 9, "device_id": 33, "type": "entry" }
+  ]
+}

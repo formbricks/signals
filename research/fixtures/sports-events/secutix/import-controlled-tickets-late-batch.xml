@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+  <s:Header>
+    <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd">
+      <wsse:UsernameToken>
+        <wsse:Username>HARBOUR_AC</wsse:Username>
+        <wsse:Password Type="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-username-token-profile-1.0#PasswordText">not-a-real-password</wsse:Password>
+      </wsse:UsernameToken>
+    </wsse:Security>
+  </s:Header>
+  <s:Body>
+    <importControlledTicket xmlns="http://v1_6.ExternalAccessControlService.service.secutix.com">
+      <requestId xmlns="">4471</requestId>
+      <controlledTickets xmlns="">
+        <acIdentifier>20270314204512</acIdentifier>
+        <barcode>3310482277190045120600170011</barcode>
+        <controlDate>2027-03-14T17:41:07</controlDate>
+        <controlResult>OK</controlResult>
+        <failureReason>OK</failureReason>
+        <gateCode>G4</gateCode>
+        <sectorCode>NORTH-L</sectorCode>
+      </controlledTickets>
+      <controlledTickets xmlns="">
+        <acIdentifier>20270314204512</acIdentifier>
+        <barcode>3310482277190045120600170028</barcode>
+        <controlDate>2027-03-14T17:41:15</controlDate>
+        <controlResult>OK</controlResult>
+        <failureReason>OK</failureReason>
+        <gateCode>G4</gateCode>
+        <sectorCode>NORTH-L</sectorCode>
+      </controlledTickets>
+      <controlledTickets xmlns="">
+        <acIdentifier>20270314204512</acIdentifier>
+        <barcode>3310482277190045120600170011</barcode>
+        <controlDate>2027-03-14T17:41:19</controlDate>
+        <controlResult>NOK</controlResult>
+        <failureReason>ALREADY_CONTROLLED</failureReason>
+        <gateCode>G4</gateCode>
+        <sectorCode>NORTH-L</sectorCode>
+      </controlledTickets>
+      <controlledTickets xmlns="">
+        <acIdentifier>20270314204512</acIdentifier>
+        <barcode>3310482277190045120600170035</barcode>
+        <controlDate>2027-03-14T17:42:03</controlDate>
+        <controlResult>NOK</controlResult>
+        <failureReason>BLACKLISTED</failureReason>
+        <gateCode>G4</gateCode>
+        <sectorCode>NORTH-L</sectorCode>
+      </controlledTickets>
+      <controlledTickets xmlns="">
+        <acIdentifier>20270314204512</acIdentifier>
+        <barcode>5120773300918264410500220934</barcode>
+        <controlDate>2027-03-14T17:44:50</controlDate>
+        <controlResult>OK</controlResult>
+        <failureReason>OK</failureReason>
+        <gateCode>G4</gateCode>
+        <sectorCode>NORTH-L</sectorCode>
+      </controlledTickets>
+    </importControlledTicket>
+  </s:Body>
+</s:Envelope>

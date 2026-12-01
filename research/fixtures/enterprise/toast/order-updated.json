@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-03-02T18:03:22.553Z",
+  "eventCategory": "order_updated",
+  "eventType": "order_updated",
+  "guid": "7a5b2c1d-0000-4111-8222-333344445555",
+  "details": {
+    "restaurantGuid": "c1d2e3f4-0000-4aaa-8bbb-ccccddddeeee",
+    "order": {
+      "guid": "0d1e2f3a-0000-4b5c-8d6e-7f8091a2b3c4",
+      "openedDate": "2026-03-02T17:21:07.000+0000",
+      "closedDate": "2026-03-02T18:03:20.000+0000",
+      "paidDate": "2026-03-02T18:03:20.000+0000",
+      "businessDate": 20260302,
+      "voided": false,
+      "numberOfGuests": 2,
+      "diningOption": {
+        "guid": "aaaa1111-0000-4000-8000-000000000001"
+      },
+      "checks": [
+        {
+          "guid": "11112222-0000-4333-8444-555566667777",
+          "paymentStatus": "CLOSED",
+          "totalAmount": 47.5,
+          "customer": {
+            "guid": "99998888-0000-4777-8666-555544443333",
+            "email": "test.customer.0417@example.com"
+          },
+          "selections": [
+            {
+              "guid": "s-0001",
+              "displayName": "Example Burger",
+              "quantity": 2,
+              "voided": false
+            },
+            {
+              "guid": "s-0002",
+              "displayName": "Example Lemonade",
+              "quantity": 2,
+              "voided": false
+            }
+          ],
+          "payments": [
+            {
+              "guid": "p-0001",
+              "type": "CREDIT",
+              "amount": 47.5,
+              "tipAmount": 7.0,
+              "paidDate": "2026-03-02T18:03:20.000+0000"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

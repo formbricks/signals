@@ -1,0 +1,32 @@
+{
+  "schema": "IeRuaY6cbI_HsV8Rv1Mc5g",
+  "payload": {
+    "ChangeEventHeader": {
+      "entityName": "Case",
+      "recordIds": [
+        "500XX0000000001AAA",
+        "500XX0000000002AAA"
+      ],
+      "changeType": "UPDATE",
+      "changeOrigin": "com/salesforce/api/soap/61.0;client=SfdcInternalAPI/",
+      "transactionKey": "0002343d-07d1-28a7-5d8a-f9c5c1b0a001",
+      "sequenceNumber": 1,
+      "commitTimestamp": 1772468431000,
+      "commitNumber": 10585193272713,
+      "commitUser": "005XX000001SvfQAAS",
+      "changedFields": [
+        "Status",
+        "ClosedDate",
+        "LastModifiedDate"
+      ],
+      "nulledFields": [],
+      "diffFields": []
+    },
+    "Status": "Closed",
+    "ClosedDate": "2026-03-02T16:20:31.000Z",
+    "LastModifiedDate": "2026-03-02T16:20:31.000Z"
+  },
+  "event": {
+    "replayId": 2071
+  }
+}

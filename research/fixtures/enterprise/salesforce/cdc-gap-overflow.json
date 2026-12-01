@@ -1,0 +1,24 @@
+{
+  "schema": "IeRuaY6cbI_HsV8Rv1Mc5g",
+  "payload": {
+    "ChangeEventHeader": {
+      "entityName": "Case",
+      "recordIds": [
+        "000000000000000AAA"
+      ],
+      "changeType": "GAP_OVERFLOW",
+      "changeOrigin": "",
+      "transactionKey": "0002343d-07d1-28a7-5d8a-f9c5c1b0a009",
+      "sequenceNumber": 1,
+      "commitTimestamp": 1772468700000,
+      "commitNumber": 10585193299999,
+      "commitUser": "005XX000001SvfQAAS",
+      "changedFields": [],
+      "nulledFields": [],
+      "diffFields": []
+    }
+  },
+  "event": {
+    "replayId": 2079
+  }
+}

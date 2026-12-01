@@ -1,0 +1,5 @@
+ticket_key,customer_key,email,paid_amount,num_seats,first_name,last_name,purchase_timestamp,phone,event_date,event_name,event_key,artist_name,venue_name,price_code,province,city,country,postal_code
+10000731442-1,88213,imke.fixture@example.com,148.00,4,Imke,Fixture,2027-02-20T19:42:11+01:00,0405550100,2027-03-14T18:30:00+01:00,Riverside Rovers - Kestrel City,RRKC2703,Riverside Rovers,Harbour Park Stadium,ADULT,,Hamburg,DE,20457
+10000739915-1,90417,old.address@example.net,37.00,1,Jonte,Placeholder,2027-03-01T09:14:50+01:00,,2027-03-21T13:30:00+01:00,Riverside Rovers - Northgate Athletic,RRNA2103,Riverside Rovers,Harbour Park Stadium,ADULT,,Hamburg,DE,20459
+10000744020-1,,,42.00,1,,,2027-03-14T15:58:02+01:00,,2027-03-14T18:30:00+01:00,Riverside Rovers - Kestrel City,RRKC2703,Riverside Rovers,Harbour Park Stadium,BOXOFF,,,,
+10000731442-1,88213,imke.fixture@example.com,148.00,4,Imke,Fixture,2027-02-20T19:42:11+01:00,0405550100,2027-03-14T18:30:00+01:00,Riverside Rovers - Kestrel City,RRKC2703,Riverside Rovers,Harbour Park Stadium,ADULT,,Hamburg,DE,20457

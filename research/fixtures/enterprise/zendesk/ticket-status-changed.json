@@ -1,0 +1,38 @@
+{
+  "account_id": 22129848,
+  "id": "2b24ef10-19d2-4b4b-8a9c-00a0c7d3e901",
+  "subject": "zen:ticket:4711",
+  "time": "2026-03-02T14:11:09.827254904Z",
+  "type": "zen:event-type:ticket.status_changed",
+  "zendesk_event_version": "2022-11-06",
+  "detail": {
+    "id": "4711",
+    "status": "SOLVED",
+    "priority": "NORMAL",
+    "type": "INCIDENT",
+    "requester_id": "900417",
+    "assignee_id": "500012",
+    "organization_id": "700055",
+    "external_id": "EO-10427",
+    "created_at": "2026-03-01T08:30:00Z",
+    "updated_at": "2026-03-02T14:11:09Z",
+    "via": {
+      "channel": "email"
+    },
+    "tags": [
+      "delivery",
+      "late"
+    ]
+  },
+  "event": {
+    "current": "SOLVED",
+    "previous": "OPEN",
+    "meta": {
+      "sequence": {
+        "id": "01JNC5X8Z3Q6T7V9W0A1B2C3D4",
+        "position": 1,
+        "total": 2
+      }
+    }
+  }
+}

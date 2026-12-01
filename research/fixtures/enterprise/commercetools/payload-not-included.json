@@ -1,0 +1,18 @@
+{
+  "notificationType": "Message",
+  "projectKey": "example-outfitters",
+  "id": "9d1e2f3a-4b5c-4d6e-8f70-112233445566",
+  "version": 1,
+  "sequenceNumber": 1,
+  "resource": {
+    "typeId": "order",
+    "id": "6f2a1c9d-7e3b-4a55-b0c1-9d8e7f6a5b4c"
+  },
+  "resourceVersion": 1,
+  "payloadNotIncluded": {
+    "reason": "Payload too large",
+    "payloadType": "OrderCreated"
+  },
+  "createdAt": "2026-03-02T09:15:43.002Z",
+  "lastModifiedAt": "2026-03-02T09:15:43.002Z"
+}

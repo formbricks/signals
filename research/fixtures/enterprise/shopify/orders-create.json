@@ -1,0 +1,46 @@
+{
+  "id": 5550001234567,
+  "admin_graphql_api_id": "gid://shopify/Order/5550001234567",
+  "name": "#10427",
+  "order_number": 10427,
+  "test": false,
+  "created_at": "2026-03-02T10:15:42+01:00",
+  "updated_at": "2026-03-02T10:15:44+01:00",
+  "processed_at": "2026-03-02T10:15:41+01:00",
+  "currency": "EUR",
+  "total_price": "84.80",
+  "financial_status": "paid",
+  "fulfillment_status": null,
+  "email": "test.customer.0417@example.com",
+  "customer": {
+    "id": 7770001112223,
+    "email": "test.customer.0417@example.com",
+    "first_name": "Test",
+    "last_name": "Customer-0417"
+  },
+  "line_items": [
+    {
+      "id": 9990000000001,
+      "sku": "XMP-BOOT-42",
+      "title": "Example Trail Boot",
+      "quantity": 1,
+      "price": "69.90",
+      "fulfillment_status": null
+    },
+    {
+      "id": 9990000000002,
+      "sku": "XMP-SOCK-M",
+      "title": "Example Wool Sock",
+      "quantity": 2,
+      "price": "7.45",
+      "fulfillment_status": null
+    }
+  ],
+  "fulfillments": [],
+  "shipping_lines": [
+    {
+      "code": "standard",
+      "price": "0.00"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "EnterpriseId": "851df8c8-90f2-4c4a-8e01-a4fc46b25178",
+  "IntegrationId": "c8bee838-7fb1-4f4e-8fac-ac87008b2f90",
+  "Events": [
+    {
+      "Discriminator": "ServiceOrderUpdated",
+      "Value": {
+        "Id": "bfee2c44-1f84-4326-a862-5289598f6e85"
+      }
+    },
+    {
+      "Discriminator": "CustomerAdded",
+      "Value": {
+        "Id": "794dbb77-0a9a-4170-9fa9-62ea4bf2a56e"
+      }
+    },
+    {
+      "Discriminator": "CustomerUpdated",
+      "Value": {
+        "Id": "794dbb77-0a9a-4170-9fa9-62ea4bf2a56e"
+      }
+    }
+  ]
+}

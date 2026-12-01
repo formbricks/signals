@@ -1,0 +1,30 @@
+{
+  "id": "whk_del_66e1000000000000000000b7",
+  "type": "ticketTransfer.transferred",
+  "mode": "prod",
+  "data": {
+    "ticketTransfer": {
+      "_id": "66e0f00000000000000000t1",
+      "secret": "REDACTED-IN-FIXTURE",
+      "ticketIds": ["65e9d1f0aa11bb22cc330002"],
+      "eventId": "65d0c0ffee00000000000314",
+      "sellerId": "64a000000000000000000001",
+      "status": "TRANSFERRED",
+      "origin": "customer",
+      "recipient": { "email": "tarek.sample@example.org", "customerId": "65f000000000000000000c77" },
+      "sender": { "email": "imke.fixture@example.com", "customerId": "65a000000000000000000c12", "firstname": "Imke", "lastname": "Fixture" },
+      "outcome": {
+        "tickets": [
+          { "ticketId": "66e1000000000000000000n2", "originTicketId": "65e9d1f0aa11bb22cc330002" }
+        ]
+      },
+      "history": [
+        { "_id": "66e0f00000000000000000h1", "date": "2027-03-11T19:20:05.000Z", "userId": "65a000000000000000000c12", "type": "created" },
+        { "_id": "66e0f00000000000000000h2", "date": "2027-03-12T08:05:44.000Z", "userId": "65f000000000000000000c77", "type": "transferred" }
+      ],
+      "expiresAt": "2027-03-14T15:30:00.000Z",
+      "createdAt": "2027-03-11T19:20:05.000Z",
+      "updatedAt": "2027-03-12T08:05:44.000Z"
+    }
+  }
+}

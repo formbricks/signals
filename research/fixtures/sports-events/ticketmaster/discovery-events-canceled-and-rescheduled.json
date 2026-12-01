@@ -1,0 +1,71 @@
+{
+  "_embedded": {
+    "events": [
+      {
+        "name": "Riverside Rovers vs. Northgate Athletic",
+        "type": "event",
+        "id": "vvG1zZ9KfixtRR",
+        "test": false,
+        "url": "https://www.ticketmaster.example/event/0F0061A2C3D4E5F6",
+        "locale": "en-us",
+        "dates": {
+          "start": {
+            "localDate": "2027-03-21",
+            "localTime": "13:30:00",
+            "dateTime": "2027-03-21T12:30:00Z",
+            "dateTBD": false,
+            "dateTBA": false,
+            "timeTBA": false,
+            "noSpecificTime": false
+          },
+          "timezone": "Europe/Berlin",
+          "status": { "code": "canceled" },
+          "spanMultipleDays": false
+        },
+        "_embedded": {
+          "venues": [
+            {
+              "name": "Harbour Park Stadium",
+              "type": "venue",
+              "id": "KovZfixtHP01",
+              "test": false,
+              "locale": "en-us",
+              "postalCode": "20457",
+              "timezone": "Europe/Berlin",
+              "city": { "name": "Hamburg" },
+              "country": { "name": "Germany", "countryCode": "DE" },
+              "address": { "line1": "1 Example Quay" },
+              "location": { "longitude": "9.99000000", "latitude": "53.54000000" }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Riverside Rovers vs. Eastfield Town",
+        "type": "event",
+        "id": "vvG1zZ9KfixtET",
+        "test": false,
+        "url": "https://www.ticketmaster.example/event/0F0061A2C3D4E5F7",
+        "locale": "en-us",
+        "dates": {
+          "start": {
+            "localDate": "2027-04-18",
+            "dateTBD": false,
+            "dateTBA": false,
+            "timeTBA": true,
+            "noSpecificTime": false
+          },
+          "timezone": "Europe/Berlin",
+          "status": { "code": "rescheduled" },
+          "spanMultipleDays": false
+        },
+        "_embedded": {
+          "venues": [
+            { "name": "Harbour Park Stadium", "type": "venue", "id": "KovZfixtHP01", "test": false, "timezone": "Europe/Berlin" }
+          ]
+        }
+      }
+    ]
+  },
+  "page": { "size": 20, "totalElements": 2, "totalPages": 1, "number": 0 }
+}

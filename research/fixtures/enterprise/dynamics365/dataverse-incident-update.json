@@ -1,0 +1,106 @@
+{
+  "BusinessUnitId": "e2b9dd85-0000-4000-8000-000000000001",
+  "CorrelationId": "aaaa0000-bb11-4222-83cc-444444dddddd",
+  "Depth": 1,
+  "InitiatingUserId": "11bb11bb-cc22-4d33-8e44-55ff55ff55ff",
+  "InputParameters": [
+    {
+      "key": "Target",
+      "value": {
+        "__type": "Entity:http://schemas.microsoft.com/xrm/2011/Contracts",
+        "Attributes": [
+          {
+            "key": "statecode",
+            "value": {
+              "__type": "OptionSetValue:http://schemas.microsoft.com/xrm/2011/Contracts",
+              "Value": 1
+            }
+          },
+          {
+            "key": "incidentid",
+            "value": "6d81597f-0f9f-4711-8122-000d3aa2331c"
+          },
+          {
+            "key": "modifiedon",
+            "value": "/Date(1772466130000)/"
+          }
+        ],
+        "Id": "6d81597f-0f9f-4711-8122-000d3aa2331c",
+        "LogicalName": "incident"
+      }
+    }
+  ],
+  "MessageName": "Update",
+  "Mode": 1,
+  "OperationCreatedOn": "/Date(1772466131000-0800)/",
+  "OperationId": "4af10637-4ea2-4711-8122-000d3aa2331c",
+  "OrganizationName": "exampleorg",
+  "PreEntityImages": [
+    {
+      "key": "pre",
+      "value": {
+        "Attributes": [
+          {
+            "key": "statecode",
+            "value": {
+              "__type": "OptionSetValue:http://schemas.microsoft.com/xrm/2011/Contracts",
+              "Value": 0
+            }
+          },
+          {
+            "key": "ticketnumber",
+            "value": "CAS-04711-X1Y2Z3"
+          },
+          {
+            "key": "customerid",
+            "value": {
+              "__type": "EntityReference:http://schemas.microsoft.com/xrm/2011/Contracts",
+              "Id": "0a0b0c0d-1111-4222-8333-444455556666",
+              "LogicalName": "contact",
+              "Name": "Test Customer-0417"
+            }
+          }
+        ],
+        "Id": "6d81597f-0f9f-4711-8122-000d3aa2331c",
+        "LogicalName": "incident"
+      }
+    }
+  ],
+  "PostEntityImages": [
+    {
+      "key": "post",
+      "value": {
+        "Attributes": [
+          {
+            "key": "statecode",
+            "value": {
+              "__type": "OptionSetValue:http://schemas.microsoft.com/xrm/2011/Contracts",
+              "Value": 1
+            }
+          },
+          {
+            "key": "ticketnumber",
+            "value": "CAS-04711-X1Y2Z3"
+          },
+          {
+            "key": "customerid",
+            "value": {
+              "__type": "EntityReference:http://schemas.microsoft.com/xrm/2011/Contracts",
+              "Id": "0a0b0c0d-1111-4222-8333-444455556666",
+              "LogicalName": "contact",
+              "Name": "Test Customer-0417"
+            }
+          }
+        ],
+        "Id": "6d81597f-0f9f-4711-8122-000d3aa2331c",
+        "LogicalName": "incident"
+      }
+    }
+  ],
+  "PrimaryEntityId": "6d81597f-0f9f-4711-8122-000d3aa2331c",
+  "PrimaryEntityName": "incident",
+  "SecondaryEntityName": "none",
+  "SharedVariables": [],
+  "Stage": 40,
+  "UserId": "11bb11bb-cc22-4d33-8e44-55ff55ff55ff"
+}

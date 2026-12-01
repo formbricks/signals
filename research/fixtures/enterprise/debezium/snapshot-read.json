@@ -1,0 +1,33 @@
+{
+  "key": {
+    "id": 10390
+  },
+  "value": {
+    "before": null,
+    "after": {
+      "id": 10390,
+      "order_number": "EO-10390",
+      "customer_id": 104102,
+      "status": "DELIVERED",
+      "tracking_number": "00340434161094000390",
+      "updated_at": 1772363100000000
+    },
+    "source": {
+      "version": "3.1.0.Final",
+      "connector": "postgresql",
+      "name": "shopdb",
+      "ts_ms": 1772410200000,
+      "snapshot": "true",
+      "db": "shop",
+      "sequence": "[\"24023119\",\"24023128\"]",
+      "schema": "public",
+      "table": "orders",
+      "txId": 5290,
+      "lsn": 23999000,
+      "xmin": null
+    },
+    "op": "r",
+    "ts_ms": 1772410201000,
+    "transaction": null
+  }
+}

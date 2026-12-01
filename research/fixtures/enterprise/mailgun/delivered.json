@@ -1,0 +1,41 @@
+{
+  "signature": {
+    "timestamp": "1772442966",
+    "token": "0a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f607182",
+    "signature": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "event-data": {
+    "id": "CPgfbmQMTCKtHW6uIWtuVe",
+    "event": "delivered",
+    "timestamp": 1772442965.521085,
+    "log-level": "info",
+    "recipient": "test.customer.0417@example.com",
+    "recipient-domain": "example.com",
+    "tags": [
+      "order_confirmation"
+    ],
+    "user-variables": {
+      "order_id": "EO-10427"
+    },
+    "message": {
+      "headers": {
+        "message-id": "20260302091602.1.0A1B2C3D4E5F6071@mg.example.com",
+        "to": "test.customer.0417@example.com",
+        "from": "orders@mg.example.com",
+        "subject": "Your order EO-10427"
+      },
+      "size": 5120
+    },
+    "delivery-status": {
+      "code": 250,
+      "message": "OK",
+      "attempt-no": 1,
+      "session-seconds": 0.43,
+      "tls": true
+    },
+    "flags": {
+      "is-test-mode": false,
+      "is-authenticated": true
+    }
+  }
+}

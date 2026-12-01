@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Pport xmlns="http://www.thalesgroup.com/rtti/PushPort/v16" xmlns:ns5="http://www.thalesgroup.com/rtti/PushPort/Forecasts/v3" ts="2026-04-06T09:14:07.4170000+01:00" version="16.0">
+  <uR updateOrigin="TD">
+    <TS rid="202604067100417" uid="X10417" ssd="2026-04-06">
+      <ns5:Location tpl="XMPLCEN" wta="09:20" wtd="09:21:30" pta="09:20" ptd="09:21">
+        <ns5:arr et="09:26" src="Darwin"/>
+        <ns5:dep et="09:27" src="Darwin"/>
+        <ns5:plat>2</ns5:plat>
+      </ns5:Location>
+      <ns5:Location tpl="XMPLEST" wta="23:58" wtd="00:01" pta="23:58" ptd="00:01">
+        <ns5:arr et="00:04" src="Darwin"/>
+        <ns5:dep et="00:05" src="Darwin"/>
+      </ns5:Location>
+    </TS>
+  </uR>
+</Pport>

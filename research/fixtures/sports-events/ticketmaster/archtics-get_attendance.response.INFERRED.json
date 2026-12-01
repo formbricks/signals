@@ -1,0 +1,14 @@
+{
+  "_fixture_note": "The Archtics response schema is not public. Only the request is documented. Every field name below is a guess at what an account/seat/scan row would carry; do not treat it as the vendor's shape.",
+  "command1": {
+    "cmd": "get_attendance",
+    "ref": "fixture-0001",
+    "result": 0,
+    "page": 0,
+    "attendance": [
+      { "acct_id": 100479, "event_name": "RR270314", "section_name": "N12", "row_name": "14", "seat_num": 7, "barcode": "771900451206", "scan_datetime": "2027-03-14 17:41:07", "gate": "G4", "result": "VALID" },
+      { "acct_id": 100479, "event_name": "RR270314", "section_name": "N12", "row_name": "14", "seat_num": 8, "barcode": "771900451213", "scan_datetime": "2027-03-14 17:41:15", "gate": "G4", "result": "VALID" },
+      { "acct_id": 100479, "event_name": "RR270314", "section_name": "N12", "row_name": "14", "seat_num": 9, "barcode": "771900451220", "scan_datetime": null, "gate": null, "result": null }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "type": "record",
+  "name": "OrderShipped",
+  "namespace": "com.example.orders",
+  "fields": [
+    {
+      "name": "event_id",
+      "type": "string"
+    },
+    {
+      "name": "order_id",
+      "type": "string"
+    },
+    {
+      "name": "customer_id",
+      "type": [
+        "null",
+        "string"
+      ],
+      "default": null
+    },
+    {
+      "name": "shipped_at",
+      "type": {
+        "type": "long",
+        "logicalType": "timestamp-millis"
+      }
+    },
+    {
+      "name": "carrier",
+      "type": "string"
+    },
+    {
+      "name": "parcels",
+      "type": {
+        "type": "array",
+        "items": {
+          "type": "record",
+          "name": "Parcel",
+          "fields": [
+            {
+              "name": "tracking_number",
+              "type": "string"
+            },
+            {
+              "name": "weight_grams",
+              "type": "int"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

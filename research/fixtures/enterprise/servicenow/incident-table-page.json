@@ -1,0 +1,34 @@
+{
+  "result": [
+    {
+      "sys_id": "9d385017c611228701d22104cc95c371",
+      "number": "INC0010427",
+      "state": "6",
+      "incident_state": "6",
+      "caller_id": {
+        "link": "https://example.service-now.com/api/now/table/sys_user/5137153cc611227c000bbd1bd8cd2007",
+        "value": "5137153cc611227c000bbd1bd8cd2007"
+      },
+      "opened_at": "2026-03-01 08:30:00",
+      "resolved_at": "2026-03-02 14:11:09",
+      "sys_updated_on": "2026-03-02 14:11:09",
+      "sys_mod_count": "5",
+      "short_description": "Parcel locker did not open"
+    },
+    {
+      "sys_id": "46e18c0fa9fe19810066a0083f76bd56",
+      "number": "INC0010431",
+      "state": "2",
+      "incident_state": "2",
+      "caller_id": {
+        "link": "https://example.service-now.com/api/now/table/sys_user/62826bf03710200044e0bfc8bcbe5df1",
+        "value": "62826bf03710200044e0bfc8bcbe5df1"
+      },
+      "opened_at": "2026-03-02 13:55:41",
+      "resolved_at": "",
+      "sys_updated_on": "2026-03-02 14:02:00",
+      "sys_mod_count": "1",
+      "short_description": "Refund not received"
+    }
+  ]
+}

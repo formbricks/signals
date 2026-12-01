@@ -1,0 +1,6 @@
+{
+  "topicName": "channel.metadata",
+  "eventBody": {
+    "message": "WebSocket Heartbeat"
+  }
+}

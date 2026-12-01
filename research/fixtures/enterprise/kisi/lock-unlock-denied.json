@@ -1,0 +1,16 @@
+{
+  "uuid": "6b7c8d9e-0000-4f10-8a2b-3c4d5e6f7a8b",
+  "actor_type": "User",
+  "actor_id": 900417,
+  "actor_name": "Test Member-0417",
+  "object_type": "Lock",
+  "object_id": 31001,
+  "object_name": "Studio Front Door",
+  "organization_id": 120,
+  "place_id": 4501,
+  "success": false,
+  "type": "lock.unlock",
+  "error_code": "restriction_time",
+  "error_message": "Outside of allowed time window",
+  "created_at": "2026-03-02T05:41:17.000Z"
+}

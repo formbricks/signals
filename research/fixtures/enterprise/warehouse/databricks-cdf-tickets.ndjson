@@ -1,0 +1,5 @@
+{"ticket_id": "T-4711", "customer_id": "104217", "status": "open", "updated_at": "2026-03-01T08:30:00.000Z", "_change_type": "update_preimage", "_commit_version": 812, "_commit_timestamp": "2026-03-02T14:15:00.000Z"}
+{"ticket_id": "T-4711", "customer_id": "104217", "status": "solved", "updated_at": "2026-03-02T14:11:09.000Z", "_change_type": "update_postimage", "_commit_version": 812, "_commit_timestamp": "2026-03-02T14:15:00.000Z"}
+{"ticket_id": "T-4712", "customer_id": "104388", "status": "open", "updated_at": "2026-03-02T13:55:41.000Z", "_change_type": "insert", "_commit_version": 812, "_commit_timestamp": "2026-03-02T14:15:00.000Z"}
+{"ticket_id": "T-4712", "customer_id": "104388", "status": "open", "updated_at": "2026-03-02T13:55:41.000Z", "_change_type": "update_preimage", "_commit_version": 813, "_commit_timestamp": "2026-03-02T14:30:00.000Z"}
+{"ticket_id": "T-4712", "customer_id": "104388", "status": "open", "updated_at": "2026-03-02T14:20:00.000Z", "_change_type": "update_postimage", "_commit_version": 813, "_commit_timestamp": "2026-03-02T14:30:00.000Z"}

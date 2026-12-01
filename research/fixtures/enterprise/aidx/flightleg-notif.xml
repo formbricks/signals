@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<IATA_AIDX_FlightLegNotifRQ xmlns="http://www.iata.org/IATA/2007/00" Version="21.3" TimeStamp="2026-03-02T06:41:10Z" Target="Production" TransactionIdentifier="XMP-0000417">
+  <Originator CompanyShortName="XMPOPS"/>
+  <FlightLeg>
+    <LegIdentifier>
+      <Airline CodeContext="3">XQ</Airline><FlightNumber>417</FlightNumber>
+      <DepartureAirport CodeContext="3">XAA</DepartureAirport><ArrivalAirport CodeContext="3">XBB</ArrivalAirport>
+      <OriginDate>2026-03-02</OriginDate><RepeatNumber>1</RepeatNumber>
+    </LegIdentifier>
+    <LegData>
+      <OperationalStatus RepeatIndex="1" CodeContext="1245">DEL</OperationalStatus>
+      <OperationTime OperationQualifier="OFB" CodeContext="2005" TimeType="SCT">2026-03-02T07:05:00Z</OperationTime>
+      <OperationTime OperationQualifier="OFB" CodeContext="2005" TimeType="EST">2026-03-02T07:50:00Z</OperationTime>
+    </LegData>
+  </FlightLeg>
+  <FlightLeg>
+    <LegIdentifier>
+      <Airline CodeContext="3">XQ</Airline><FlightNumber>388</FlightNumber>
+      <DepartureAirport CodeContext="3">XCC</DepartureAirport><ArrivalAirport CodeContext="3">XAA</ArrivalAirport>
+      <OriginDate>2026-03-02</OriginDate><RepeatNumber>1</RepeatNumber>
+    </LegIdentifier>
+    <LegData>
+      <OperationalStatus RepeatIndex="1" CodeContext="1245">ARR</OperationalStatus>
+      <OperationTime OperationQualifier="ONB" CodeContext="2005" TimeType="SCT">2026-03-02T06:30:00Z</OperationTime>
+      <OperationTime OperationQualifier="ONB" CodeContext="2005" TimeType="ACT">2026-03-02T06:38:00Z</OperationTime>
+    </LegData>
+  </FlightLeg>
+</IATA_AIDX_FlightLegNotifRQ>

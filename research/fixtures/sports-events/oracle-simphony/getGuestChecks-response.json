@@ -1,0 +1,59 @@
+{
+  "curUTC": "2027-03-14T20:15:00",
+  "locRef": "HARBOURPARK",
+  "guestChecks": [
+    {
+      "guestCheckId": 880014501,
+      "chkNum": 4501,
+      "opnBusDt": "2027-03-14",
+      "opnUTC": "2027-03-14T17:12:10",
+      "opnLcl": "2027-03-14T18:12:10",
+      "clsdBusDt": "2027-03-14",
+      "clsdUTC": "2027-03-14T17:12:44",
+      "clsdLcl": "2027-03-14T18:12:44",
+      "lastTransUTC": "2027-03-14T17:12:44",
+      "lastTransLcl": "2027-03-14T18:12:44",
+      "lastUpdatedUTC": "2027-03-14T20:14:31",
+      "lastUpdatedLcl": "2027-03-14T21:14:31",
+      "clsdFlag": true,
+      "gstCnt": 1,
+      "subTtl": 13.5,
+      "chkTtl": 13.5,
+      "dscTtl": 0,
+      "payTtl": 13.5,
+      "balDueTtl": 0,
+      "rvcNum": 12,
+      "otNum": 1,
+      "empNum": 3107,
+      "detailLines": [
+        { "guestCheckLineItemId": 99000450101, "lineNum": 1, "detailUTC": "2027-03-14T17:12:15", "detailLcl": "2027-03-14T18:12:15", "lastUpdateUTC": "2027-03-14T17:12:15", "busDt": "2027-03-14", "wsNum": 41, "dspTtl": 6.5, "dspQty": 1, "aggTtl": 6.5, "aggQty": 1, "chkEmpNum": 3107, "menuItem": { "miNum": 2001 } },
+        { "guestCheckLineItemId": 99000450102, "lineNum": 2, "detailUTC": "2027-03-14T17:12:21", "detailLcl": "2027-03-14T18:12:21", "lastUpdateUTC": "2027-03-14T17:12:21", "busDt": "2027-03-14", "wsNum": 41, "dspTtl": 7.0, "dspQty": 2, "aggTtl": 7.0, "aggQty": 2, "chkEmpNum": 3107, "menuItem": { "miNum": 2014 } },
+        { "guestCheckLineItemId": 99000450103, "lineNum": 3, "detailUTC": "2027-03-14T17:12:44", "detailLcl": "2027-03-14T18:12:44", "lastUpdateUTC": "2027-03-14T17:12:44", "busDt": "2027-03-14", "wsNum": 41, "dspTtl": 13.5, "dspQty": 1, "aggTtl": 13.5, "aggQty": 1, "chkEmpNum": 3107, "tenderMedia": { "tmedNum": 3 } }
+      ]
+    },
+    {
+      "guestCheckId": 880014502,
+      "chkNum": 4502,
+      "opnBusDt": "2027-03-14",
+      "opnUTC": "2027-03-14T18:31:02",
+      "opnLcl": "2027-03-14T19:31:02",
+      "lastTransUTC": "2027-03-14T18:31:40",
+      "lastTransLcl": "2027-03-14T19:31:40",
+      "lastUpdatedUTC": "2027-03-14T20:14:33",
+      "lastUpdatedLcl": "2027-03-14T21:14:33",
+      "clsdFlag": false,
+      "gstCnt": 2,
+      "subTtl": 21.0,
+      "chkTtl": 21.0,
+      "payTtl": 0,
+      "balDueTtl": 21.0,
+      "rvcNum": 12,
+      "otNum": 1,
+      "empNum": 3107,
+      "tblName": "N12-R14",
+      "detailLines": [
+        { "guestCheckLineItemId": 99000450201, "lineNum": 1, "detailUTC": "2027-03-14T18:31:40", "detailLcl": "2027-03-14T19:31:40", "lastUpdateUTC": "2027-03-14T18:31:40", "busDt": "2027-03-14", "wsNum": 44, "seatNum": 7, "dspTtl": 21.0, "dspQty": 3, "aggTtl": 21.0, "aggQty": 3, "chkEmpNum": 3107, "menuItem": { "miNum": 2001 } }
+      ]
+    }
+  ]
+}

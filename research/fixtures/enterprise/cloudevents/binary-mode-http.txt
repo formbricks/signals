@@ -1,0 +1,11 @@
+POST /ingest HTTP/1.1
+Host: signals.example.com
+ce-specversion: 1.0
+ce-type: com.example.locker.parcel.collected
+ce-source: /lockers/station-17
+ce-id: 7c0a3a0e-0000-4b1d-8f2a-000000000417
+ce-time: 2026-03-03T18:22:05Z
+ce-subject: parcel/00340434161094000417
+Content-Type: application/json
+
+{"lockerId":"L-17-042","compartment":"B7","pickupCodeUsed":true,"recipientRef":"104217"}

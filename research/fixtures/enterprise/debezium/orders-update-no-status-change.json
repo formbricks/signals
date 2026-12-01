@@ -1,0 +1,40 @@
+{
+  "key": {
+    "id": 10427
+  },
+  "value": {
+    "before": {
+      "id": 10427,
+      "order_number": "EO-10427",
+      "customer_id": 104217,
+      "status": "SHIPPED",
+      "tracking_number": "00340434161094000417",
+      "updated_at": 1772455500000000
+    },
+    "after": {
+      "id": 10427,
+      "order_number": "EO-10427",
+      "customer_id": 104217,
+      "status": "SHIPPED",
+      "tracking_number": "00340434161094000417",
+      "updated_at": 1772455590000000
+    },
+    "source": {
+      "version": "3.1.0.Final",
+      "connector": "postgresql",
+      "name": "shopdb",
+      "ts_ms": 1772455590008,
+      "snapshot": "false",
+      "db": "shop",
+      "sequence": "[\"24023119\",\"24023128\"]",
+      "schema": "public",
+      "table": "orders",
+      "txId": 5420,
+      "lsn": 24024001,
+      "xmin": null
+    },
+    "op": "u",
+    "ts_ms": 1772455590200,
+    "transaction": null
+  }
+}

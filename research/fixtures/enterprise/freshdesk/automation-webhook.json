@@ -1,0 +1,10 @@
+{
+  "freshdesk_webhook": {
+    "ticket_id": "INC-2093",
+    "ticket_status": "Resolved",
+    "ticket_requester_email": "test.customer.0388@example.com",
+    "ticket_updated_at": "March 2 2026 at 03:11 PM",
+    "triggered_event": "{status:{from:Open,to:Resolved}}",
+    "ticket_cf_order_number": "EO-10431"
+  }
+}

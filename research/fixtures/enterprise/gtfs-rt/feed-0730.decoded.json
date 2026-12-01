@@ -1,0 +1,51 @@
+{
+  "header": {
+    "gtfsRealtimeVersion": "2.0",
+    "incrementality": "FULL_DATASET",
+    "timestamp": "1772436600"
+  },
+  "entity": [
+    {
+      "id": "tu-T-881",
+      "tripUpdate": {
+        "trip": {
+          "tripId": "T-881",
+          "startDate": "20260302",
+          "routeId": "R10"
+        },
+        "stopTimeUpdate": [
+          {
+            "stopSequence": 4,
+            "arrival": {
+              "delay": 0,
+              "time": "1772437920"
+            },
+            "stopId": "S-CENTRAL"
+          }
+        ],
+        "timestamp": "1772436595"
+      }
+    },
+    {
+      "id": "tu-T-902",
+      "tripUpdate": {
+        "trip": {
+          "tripId": "T-902",
+          "startDate": "20260302",
+          "routeId": "R22"
+        },
+        "stopTimeUpdate": [
+          {
+            "stopSequence": 2,
+            "arrival": {
+              "delay": 60,
+              "time": "1772439060"
+            },
+            "stopId": "S-HARBOUR"
+          }
+        ],
+        "timestamp": "1772436595"
+      }
+    }
+  ]
+}

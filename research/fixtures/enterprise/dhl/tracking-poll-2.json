@@ -1,0 +1,82 @@
+{
+  "shipments": [
+    {
+      "id": "00340434161094000417",
+      "service": "parcel-de",
+      "origin": {
+        "address": {
+          "countryCode": "DE",
+          "postalCode": "12345",
+          "addressLocality": "Musterstadt"
+        }
+      },
+      "destination": {
+        "address": {
+          "countryCode": "DE",
+          "postalCode": "54321",
+          "addressLocality": "Beispielhausen"
+        }
+      },
+      "status": {
+        "timestamp": "2026-03-03T11:42:00+01:00",
+        "location": {
+          "address": {
+            "addressLocality": "Beispielhausen"
+          }
+        },
+        "statusCode": "delivered",
+        "status": "DELIVERED",
+        "description": "The shipment has been successfully delivered"
+      },
+      "details": {
+        "references": [
+          {
+            "number": "EO-10427",
+            "type": "customer-reference"
+          }
+        ]
+      },
+      "events": [
+        {
+          "timestamp": "2026-03-03T11:42:00+01:00",
+          "location": {
+            "address": {
+              "addressLocality": "Beispielhausen"
+            }
+          },
+          "statusCode": "delivered",
+          "status": "DELIVERED",
+          "description": "The shipment has been successfully delivered"
+        },
+        {
+          "timestamp": "2026-03-03T07:58:00+01:00",
+          "location": {
+            "address": {
+              "addressLocality": "Beispielhausen"
+            }
+          },
+          "statusCode": "transit",
+          "status": "The shipment has been loaded onto the delivery vehicle",
+          "description": "The shipment has been loaded onto the delivery vehicle"
+        },
+        {
+          "timestamp": "2026-03-02T19:31:00",
+          "location": {
+            "address": {
+              "addressLocality": "Musterstadt"
+            }
+          },
+          "statusCode": "transit",
+          "status": "The shipment has been processed in the parcel center of origin",
+          "description": "The shipment has been processed in the parcel center of origin"
+        },
+        {
+          "timestamp": "2026-03-02T10:20:00+01:00",
+          "statusCode": "pre-transit",
+          "status": "The instruction data for this shipment have been provided by the sender to DHL electronically",
+          "description": "The instruction data for this shipment have been provided by the sender to DHL electronically"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "type": "next",
+  "id": "sub-1",
+  "payload": {
+    "data": {
+      "newEvent": {
+        "metadata": {
+          "offset": "8417",
+          "uniqueEventId": "5a1b2c3d-0000-4e5f-8a6b-7c8d9e0f1a2b"
+        },
+        "moduleName": "RESERVATION",
+        "eventName": "CHECK IN",
+        "primaryKey": "5104417",
+        "hotelId": "XMPVIE",
+        "publisherId": "FRONTDESK07",
+        "actionInstanceId": "991204417",
+        "timestamp": "2026-03-02 16:45:48.000",
+        "detail": [
+          {
+            "elementName": "RESERVATION STATUS",
+            "oldValue": "RESERVED",
+            "newValue": "CHECKED IN",
+            "scopeFrom": "",
+            "scopeTo": ""
+          },
+          {
+            "elementName": "ROOM",
+            "oldValue": "",
+            "newValue": "0417",
+            "scopeFrom": "2026-03-02",
+            "scopeTo": "2026-03-05"
+          },
+          {
+            "elementName": "NAME ID",
+            "oldValue": "771204",
+            "newValue": "771204",
+            "scopeFrom": "",
+            "scopeTo": ""
+          }
+        ]
+      }
+    }
+  }
+}

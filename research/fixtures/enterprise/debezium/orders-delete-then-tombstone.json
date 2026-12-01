@@ -1,0 +1,41 @@
+[
+  {
+    "key": {
+      "id": 10102
+    },
+    "value": {
+      "before": {
+        "id": 10102,
+        "order_number": "EO-10102",
+        "customer_id": 103900,
+        "status": "CANCELLED",
+        "tracking_number": null,
+        "updated_at": 1771574400000000
+      },
+      "after": null,
+      "source": {
+        "version": "3.1.0.Final",
+        "connector": "postgresql",
+        "name": "shopdb",
+        "ts_ms": 1772413200000,
+        "snapshot": "false",
+        "db": "shop",
+        "sequence": "[\"24023119\",\"24023128\"]",
+        "schema": "public",
+        "table": "orders",
+        "txId": 5301,
+        "lsn": 24000011,
+        "xmin": null
+      },
+      "op": "d",
+      "ts_ms": 1772413200090,
+      "transaction": null
+    }
+  },
+  {
+    "key": {
+      "id": 10102
+    },
+    "value": null
+  }
+]

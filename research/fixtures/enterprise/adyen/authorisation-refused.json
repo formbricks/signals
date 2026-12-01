@@ -1,0 +1,27 @@
+{
+  "live": "true",
+  "notificationItems": [
+    {
+      "NotificationRequestItem": {
+        "additionalData": {
+          "shopperReference": "104388",
+          "cardSummary": "0000",
+          "refusalReasonRaw": "51 : Insufficient funds"
+        },
+        "amount": {
+          "currency": "EUR",
+          "value": 1990
+        },
+        "eventCode": "AUTHORISATION",
+        "eventDate": "2026-03-02T11:03:12+01:00",
+        "merchantAccountCode": "ExampleOutfittersECOM",
+        "merchantReference": "EO-10431",
+        "operations": [],
+        "paymentMethod": "visa",
+        "pspReference": "XMPL0000000388AA",
+        "reason": "Refused",
+        "success": "false"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "topicName": "v2.detail.events.conversation.b1d5c1a0-3b7e-4c11-9f00-aa11bb22cc33.customer.end",
+  "version": "2",
+  "eventBody": {
+    "eventTime": 1772471695120,
+    "conversationId": "b1d5c1a0-3b7e-4c11-9f00-aa11bb22cc33",
+    "participantId": "c7e2a1f0-1111-4222-8333-0a0b0c0d0e0f",
+    "sessionId": "5d3f8a90-2222-4333-8444-1a1b1c1d1e1f",
+    "mediaType": "VOICE",
+    "provider": "Edge",
+    "direction": "INBOUND",
+    "ani": "tel:+15550100417",
+    "dnis": "tel:+15550100000",
+    "disconnectType": "PEER",
+    "interactingDurationMs": 312000
+  },
+  "metadata": {
+    "CorrelationId": "0f6a1b9c-7777-4888-8999-a0b1c2d3e4f5"
+  }
+}

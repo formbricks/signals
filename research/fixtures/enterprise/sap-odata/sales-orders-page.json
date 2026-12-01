@@ -1,0 +1,53 @@
+{
+  "d": {
+    "results": [
+      {
+        "__metadata": {
+          "id": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder('123456')",
+          "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder('123456')",
+          "type": "API_SALES_ORDER_SRV.A_SalesOrderType"
+        },
+        "SalesOrder": "123456",
+        "SalesOrderType": "OR",
+        "SoldToParty": "104217",
+        "PurchaseOrderByCustomer": "EO-10427",
+        "CreationDate": "/Date(1772409600000)/",
+        "CreationTime": "PT09H15M42S",
+        "LastChangeDateTime": "/Date(1772446325000+0000)/",
+        "OverallSDProcessStatus": "C",
+        "OverallDeliveryStatus": "C",
+        "TotalNetAmount": "84.80",
+        "TransactionCurrency": "EUR",
+        "to_Item": {
+          "__deferred": {
+            "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder('123456')/to_Item"
+          }
+        }
+      },
+      {
+        "__metadata": {
+          "id": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder('123457')",
+          "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder('123457')",
+          "type": "API_SALES_ORDER_SRV.A_SalesOrderType"
+        },
+        "SalesOrder": "123457",
+        "SalesOrderType": "OR",
+        "SoldToParty": "104388",
+        "PurchaseOrderByCustomer": "EO-10431",
+        "CreationDate": "/Date(1772409600000)/",
+        "CreationTime": "PT10H03M10S",
+        "LastChangeDateTime": "/Date(1772445790000+0000)/",
+        "OverallSDProcessStatus": "A",
+        "OverallDeliveryStatus": "A",
+        "TotalNetAmount": "19.90",
+        "TransactionCurrency": "EUR",
+        "to_Item": {
+          "__deferred": {
+            "uri": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder('123457')/to_Item"
+          }
+        }
+      }
+    ],
+    "__next": "https://sap.example.com/sap/opu/odata/sap/API_SALES_ORDER_SRV/A_SalesOrder?$filter=LastChangeDateTime%20gt%20datetimeoffset'2026-03-02T09:00:00Z'&$skiptoken=2"
+  }
+}

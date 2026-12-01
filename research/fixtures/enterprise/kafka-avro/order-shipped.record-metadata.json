@@ -1,0 +1,33 @@
+{
+  "topic": "orders.shipped.v1",
+  "partition": 3,
+  "offset": 9041417,
+  "timestamp_ms": 1772455501000,
+  "timestampType": "CreateTime",
+  "key_utf8": "EO-10427",
+  "headers": {
+    "ce_specversion": "1.0",
+    "ce_type": "com.example.orders.shipped",
+    "ce_source": "/wms/dc1",
+    "ce_id": "e-0000417",
+    "ce_time": "2026-03-02T12:45:00Z",
+    "content-type": "application/avro"
+  },
+  "value_decoded": {
+    "event_id": "e-0000417",
+    "order_id": "EO-10427",
+    "customer_id": "104217",
+    "shipped_at": 1772455500000,
+    "carrier": "XMPL",
+    "parcels": [
+      {
+        "tracking_number": "00340434161094000417",
+        "weight_grams": 2100
+      },
+      {
+        "tracking_number": "00340434161094000418",
+        "weight_grams": 1150
+      }
+    ]
+  }
+}
