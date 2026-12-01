@@ -1,0 +1,13 @@
+[package]
+name = "mapeval-runner"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+serde_json = "1"
+vrl = { version = "0.40", default-features = false, features = ["compiler", "value", "stdlib-base"] }
+jaq-core = "3"
+jaq-std = "3"
+jaq-json = "2"
+rquickjs = "0.15"
